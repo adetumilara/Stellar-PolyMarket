@@ -2,8 +2,8 @@
   "name": "stella-polymarket-oracle",
   "version": "0.1.0",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "dependencies": {
     "axios": "^1.6.0",
